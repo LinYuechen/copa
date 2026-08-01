@@ -1,0 +1,17 @@
+name: copa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip=24.2
+  - sentencepiece=0.1.99
+  - pip:
+      - accelerate==0.34.2
+      - numpy==1.26.3
+      - peft==0.7.1
+      - rouge-score==0.1.2
+      - scipy==1.14.1
+      - torch==2.4.1
+      - tqdm==4.66.5
+      - transformers==4.44.2
+      - wandb==0.16.1
